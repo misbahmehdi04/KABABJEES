@@ -1,0 +1,286 @@
+.header {
+  background: rgba(0,0,0,0.6);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  flex-wrap: wrap;
+}
+
+.header .left a {
+  font-size: 14px;
+  color: white;
+  margin-right: 20px;
+  text-decoration: none;
+  transition: color 0.6s;
+}
+
+.header .left a:hover {
+  color: #f0a835;
+}
+
+.header .right a {
+  color: white;
+  margin-left: 15px;
+  font-size: 18px;
+  text-decoration: none;
+  transition: color 0.6s;
+}
+
+.header .right a:hover {
+  color: #f0a835;
+}
+
+.video {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.video video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  min-height: 100%;
+  min-width: 100%;
+}                            
+
+hr {
+  border: 1px dashed white;
+  margin: 0;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 12px 40px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nav-left, .nav-right {
+  display: flex;
+  gap: 17px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.navbar a {
+  font-size: 16px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.4s;
+}
+
+.navbar a:hover {
+  color: #f0a835;
+}
+
+.logo {
+  flex-shrink: 0;
+}
+
+.logo img {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+.center-text {
+  text-align: center;
+  margin-top: 200px;
+  padding: 0 20px;
+  color: #e7e7e7;
+}
+
+.center-text h1 {
+  font-size: 32px;
+  font-weight: bold;
+ font-family: 'Oswald' , 'sans-serif';
+ font-weight: inherit;
+ font-size: 3rem;
+ width: 100%;
+ text-align: center;
+}
+
+      /* call section */
+     .call-section {
+  background: url('https://kababjees.com/images/16.jpg') no-repeat center center/cover; /* yahan apni dusri image ka link lagana */
+  padding: 100px 20px;
+  position: relative;
+}
+
+.call-section::before {
+  content: "";
+  position: absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.8); /* black overlay */
+}
+
+.call-section .container {
+  position: relative;
+  z-index: 1;
+}
+/* .bank-discount*/
+.bank-discounts .card {
+  border: none;
+  border-radius: 15px;
+  transition: transform 0.3s;
+}
+
+.bank-discounts .card:hover {
+  transform: translateY(-10px);
+}
+
+.bank-discounts h2 {
+  font-weight: bold;
+}
+
+.bank-discounts p {
+  font-size: 1.1rem;
+}
+
+/* gallery-section */
+.gallery-section .card {
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.gallery-section .card:hover {
+  transform: scale(1.05);
+}
+
+.gallery-section img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1); /* white arrows */
+}
+
+
+
+
+/* location section */
+.locations {
+  background-color: black;
+  padding: 3rem 0;
+  text-align: center;
+}
+
+.locations-heading {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 2.5rem;
+  position: relative;
+  display: inline-block;
+}
+
+.location {
+  margin-bottom: 2rem;
+}
+
+.location a {
+  text-decoration: none;
+  display: block;
+  color: white;
+}
+
+.location-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border: 3px solid white;
+  border-radius: 10px;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.location-img:hover {
+  transform: scale(1.05);
+  border-color: red;
+}
+
+.location-title {
+  margin-top: 0.8rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.location a:hover .location-title {
+  color: red;
+}
+.block-item a {
+  text-decoration: none;
+  color: white;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.block-item a:hover {
+  transform: translateY(-6px);
+  color: red;
+}
+
+.block-item a i,
+.block-item a h5 {
+  transition: color 0.3s ease;
+}
+
+.block-item a:hover i,
+.block-item a:hover h5 {
+  color: red;
+}
+/*footer section*/
+.footer-last {
+  background: url("https://kababjees.com/images/sac1.jpg") no-repeat center center/cover;
+  position: relative;
+  color: white;
+}
+
+.footer-last .overlay {
+  background: rgba(0,0,0,0.7);
+  width: 100%;
+  height: 100%;
+  padding: 60px 0 30px;
+}
+
+.footer-last h3 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  border-bottom: 2px solid red;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.footer-last p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #ddd;
+  margin-bottom: 10px;
+}
+
+.footer-last .row:last-child p {
+  font-size: 13px;
+  color: #aaa;
+}
